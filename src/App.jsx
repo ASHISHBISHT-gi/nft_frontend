@@ -5,7 +5,7 @@ function App() {
     <>
       <div className="flex  box-border pl-6 pr-6 h-dvh items-center justify-center bg-(--main) ">
         <main className="font-(family-name:--font-outfit) p-5 box-border rounded-2xl bg-(--card) sm:w-[25%]">
-          <img className="rounded-2xl md:aspect-square sm:w-[100%]" src="../images/image-equilibrium.jpg" alt="main" />
+          <img className="rounded-2xl md:aspect-square sm:w-[100%]" src="./images/image-equilibrium.jpg" alt="main" />
           <div>
             <h1 className="font-[600] text-2xl mt-3 mb-3 text-(--white)">Equilibrium #3429</h1>
             <p className="text-[18px] mb-3 text-(--blue500)">
