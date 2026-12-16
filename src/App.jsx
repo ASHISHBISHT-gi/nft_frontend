@@ -2,7 +2,7 @@ import "./App.css";
 import main from "./assets/images/image-equilibrium.jpg";
 import diamond from "./assets/images/icon-ethereum.svg";
 import clock from "./assets/images/icon-clock.svg";
-import avatar from "./assets/images/image-avatar.svg";
+import avatar from "./assets/images/image-avatar.png";
 function App() {
   return (
     <>
